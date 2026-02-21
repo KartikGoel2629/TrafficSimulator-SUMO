@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-02-21 23:07:25 by Eclipse SUMO GUI Version 1.24.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\hp\Desktop\Traci RL\TraffcSimulator-SUMO\New_Network.net.xml"/>
+        <route-files value="C:\Users\hp\Desktop\Traci RL\TraffcSimulator-SUMO\New_Network.rou.xml"/>
+        <additional-files value="C:\Users\hp\Desktop\Traci RL\TraffcSimulator-SUMO\New_Network.add.xml"/>
+    </input>
+
+</sumoConfiguration>
+-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e2_file.xsd">
+   <interval begin="0.00" end="300.00" id="Node2_7_SB_1" sampledSeconds="670.53" nVehEntered="20" nVehLeft="16" nVehSeen="20" meanSpeed="0.86" meanTimeLoss="31.44" meanOccupancy="36.41" maxOccupancy="66.67" meanMaxJamLengthInVehicles="1.77" meanMaxJamLengthInMeters="11.88" maxJamLengthInVehicles="4" maxJamLengthInMeters="28.87" jamLengthInVehiclesSum="530" jamLengthInMetersSum="3564.75" meanHaltingDuration="22.20" maxHaltingDuration="39.00" haltingDurationSum="555.00" meanIntervalHaltingDuration="22.20" maxIntervalHaltingDuration="39.00" intervalHaltingDurationSum="555.00" startedHalts="25.00" meanVehicleNumber="2.28" maxVehicleNumber="4" />
+   <interval begin="300.00" end="430.00" id="Node2_7_SB_1" sampledSeconds="354.25" nVehEntered="8" nVehLeft="11" nVehSeen="12" meanSpeed="0.80" meanTimeLoss="27.76" meanOccupancy="43.73" maxOccupancy="66.67" meanMaxJamLengthInVehicles="2.08" meanMaxJamLengthInMeters="13.95" maxJamLengthInVehicles="4" maxJamLengthInMeters="29.05" jamLengthInVehiclesSum="271" jamLengthInMetersSum="1815.75" meanHaltingDuration="16.04" maxHaltingDuration="38.00" haltingDurationSum="369.00" meanIntervalHaltingDuration="12.61" maxIntervalHaltingDuration="38.00" intervalHaltingDurationSum="290.00" startedHalts="20.00" meanVehicleNumber="2.80" maxVehicleNumber="4" />
+</detector>

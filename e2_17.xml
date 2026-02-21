@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-02-21 23:07:25 by Eclipse SUMO GUI Version 1.24.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\hp\Desktop\Traci RL\TraffcSimulator-SUMO\New_Network.net.xml"/>
+        <route-files value="C:\Users\hp\Desktop\Traci RL\TraffcSimulator-SUMO\New_Network.rou.xml"/>
+        <additional-files value="C:\Users\hp\Desktop\Traci RL\TraffcSimulator-SUMO\New_Network.add.xml"/>
+    </input>
+
+</sumoConfiguration>
+-->
+
+<detector xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/det_e2_file.xsd">
+   <interval begin="0.00" end="300.00" id="Node3_1_SB_1" sampledSeconds="13.00" nVehEntered="2" nVehLeft="2" nVehSeen="2" meanSpeed="1.28" meanTimeLoss="5.94" meanOccupancy="0.73" maxOccupancy="16.67" meanMaxJamLengthInVehicles="0.02" meanMaxJamLengthInMeters="0.12" maxJamLengthInVehicles="1" maxJamLengthInMeters="5.00" jamLengthInVehiclesSum="7" jamLengthInMetersSum="35.00" meanHaltingDuration="4.50" maxHaltingDuration="5.00" haltingDurationSum="9.00" meanIntervalHaltingDuration="4.50" maxIntervalHaltingDuration="5.00" intervalHaltingDurationSum="9.00" startedHalts="2.00" meanVehicleNumber="0.05" maxVehicleNumber="1" />
+   <interval begin="300.00" end="430.00" id="Node3_1_SB_1" sampledSeconds="32.61" nVehEntered="3" nVehLeft="3" nVehSeen="3" meanSpeed="1.67" meanTimeLoss="9.52" meanOccupancy="4.20" maxOccupancy="33.33" meanMaxJamLengthInVehicles="0.12" meanMaxJamLengthInMeters="0.61" maxJamLengthInVehicles="2" maxJamLengthInMeters="12.50" jamLengthInVehiclesSum="15" jamLengthInMetersSum="79.52" meanHaltingDuration="8.00" maxHaltingDuration="12.00" haltingDurationSum="16.00" meanIntervalHaltingDuration="8.00" maxIntervalHaltingDuration="12.00" intervalHaltingDurationSum="16.00" startedHalts="4.00" meanVehicleNumber="0.26" maxVehicleNumber="2" />
+</detector>

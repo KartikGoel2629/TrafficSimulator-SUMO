@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-02-21 14:29:35 by Eclipse SUMO netedit Version 1.24.0
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <flow id="f_0" begin="0.00" from="Node5_11_WB" to="Node2_12_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_1" begin="0.00" from="Node5_11_WB" to="Node7_8_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_10" begin="0.00" from="Node7_8_WB" to="Node6_9_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_11" begin="0.00" from="Node7_8_WB" to="Node5_11_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_12" begin="0.00" from="Node7_8_WB" to="Node2_12_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_13" begin="0.00" from="Node7_8_WB" to="Node0_10_NB" via="Node1_6_SB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_14" begin="0.00" from="Node7_8_WB" to="Node13_4_SB" via="Node1_6_SB Node3_1_SB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_15" begin="0.00" from="Node6_9_SB" to="Node7_8_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_16" begin="0.00" from="Node6_9_SB" to="Node0_10_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_17" begin="0.00" from="Node6_9_SB" to="Node2_12_EB" via="Node2_7_SB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_18" begin="0.00" from="Node6_9_SB" to="Node5_11_EB" via="Node5_2_SB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_19" begin="0.00" from="Node6_9_SB" to="Node13_4_SB" via="Node3_1_SB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_2" begin="0.00" from="Node5_11_WB" to="Node13_4_SB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_20" begin="0.00" from="Node0_10_SB" to="Node6_9_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_21" begin="0.00" from="Node0_10_SB" to="Node7_8_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_22" begin="0.00" from="Node0_10_SB" to="Node2_12_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_23" begin="0.00" from="Node0_10_SB" to="Node5_11_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_24" begin="0.00" from="Node0_10_SB" to="Node13_4_SB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_25" begin="0.00" from="Node13_4_NB" to="Node5_11_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_26" begin="0.00" from="Node13_4_NB" to="Node0_10_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_27" begin="0.00" from="Node13_4_NB" to="Node2_12_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_28" begin="0.00" from="Node13_4_NB" to="Node6_9_NB" via="Node3_1_NB Node1_6_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_29" begin="0.00" from="Node13_4_NB" to="Node7_8_EB" via="Node3_1_NB Node2_7_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_3" begin="0.00" from="Node5_11_WB" to="Node0_10_NB" via="Node3_1_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_4" begin="0.00" from="Node5_11_WB" to="Node6_9_NB" via="Node3_1_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_5" begin="0.00" from="Node2_12_WB" to="Node5_11_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_6" begin="0.00" from="Node2_12_WB" to="Node7_8_EB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_7" begin="0.00" from="Node2_12_WB" to="Node6_9_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_8" begin="0.00" from="Node2_12_WB" to="Node0_10_NB" end="3600.00" vehsPerHour="300"/>
+    <flow id="f_9" begin="0.00" from="Node2_12_WB" to="Node13_4_SB" via="Node3_1_SB" end="3600.00" vehsPerHour="300"/>
+</routes>
